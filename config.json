@@ -1,0 +1,5 @@
+{
+  "types": ["photo", "video", "audio", "doc", "text"],
+  "mode": "copy",
+  "leave": false
+}
